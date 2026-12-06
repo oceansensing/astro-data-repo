@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "product": "station",
+ "title": "The International Space Station's path, the coming fortnight (NASA Johnson Space Center)",
+ "fate": "carried",
+ "reason": "not due: checked 8.0 h ago, runs every 22 h",
+ "checked": "2026-12-06T06:46:30Z",
+ "updated": "2026-12-05T06:46:13Z",
+ "hour": null,
+ "modelRun": null,
+ "source": null,
+ "hours": [],
+ "files": {
+  "station.json": {
+   "bytes": 383612,
+   "sha256": "af4fdcb346d26fa6bc7a48f6e982dd2889037243d779a116765d158329656b41"
+  }
+ }
+}
