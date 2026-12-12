@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "product": "satellites",
+ "title": "Earth satellites' elements: the space stations, the brightest and every Starlink (CelesTrak, from the US Space Force's catalog)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T18:45:57Z",
+ "updated": "2026-12-12T18:45:57Z",
+ "hour": null,
+ "modelRun": null,
+ "source": null,
+ "hours": [],
+ "files": {
+  "satellites.json": {
+   "bytes": 22389,
+   "sha256": "d4539304daf9a91ce276fad3f37462563aeeee3975cb01bd8efe21cc6cebb357"
+  },
+  "starlink.json": {
+   "bytes": 1366209,
+   "sha256": "af641774b42818c822ac8f1681d811e146be275f45789a43171ca67622681eb0"
+  }
+ }
+}

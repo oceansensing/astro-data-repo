@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "product": "deepsky",
+ "title": "The deep sky: the NGC and IC objects, the Messier objects among them, and the nebulae beyond the NGC (OpenNGC, CC BY-SA 4.0; Barnard, Lynds and Sharpless through CDS; names from Wikidata)",
+ "fate": "carried",
+ "reason": "not due: checked 16.0 h ago, runs every 166 h",
+ "checked": "2026-12-12T02:47:52Z",
+ "updated": "2026-12-12T02:47:52Z",
+ "hour": null,
+ "modelRun": null,
+ "source": null,
+ "hours": [],
+ "files": {
+  "deepsky.json": {
+   "bytes": 12885,
+   "sha256": "e8aacd788f43a9e99247e05e71f4fa05f051ddb94ab0c76bdae0dd1b588596c3"
+  },
+  "nebulae.json": {
+   "bytes": 291747,
+   "sha256": "4407c9db2ff0984b12af9c27f5824d1ec397dcdade063c0aa7acc999e4155217"
+  },
+  "ngc.json": {
+   "bytes": 1206373,
+   "sha256": "643bcfaf51db245d8a1cd5ddc76b4cf80439a396f9540be8984db36a5110eccf"
+  }
+ }
+}

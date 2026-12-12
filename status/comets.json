@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "comets",
+ "title": "Comets a small telescope shows, or passing near the Earth, in the coming year (IAU Minor Planet Center)",
+ "fate": "carried",
+ "reason": "not due: checked 11.9 h ago, runs every 22 h",
+ "checked": "2026-12-12T06:52:28Z",
+ "updated": "2026-12-12T06:52:28Z",
+ "hour": "2026-12-12T06:00Z",
+ "modelRun": null,
+ "source": "IAU Minor Planet Center",
+ "hours": [
+  "2026-12-12T06:00Z"
+ ],
+ "files": {
+  "comets.json": {
+   "bytes": 1960,
+   "sha256": "51ca905b0e7ec3a4831e39df6288df5f35823c11122b005daf2571804338ef1a"
+  }
+ }
+}
