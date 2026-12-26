@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T20:44:51Z",
+ "mode": "full",
+ "fates": {
+  "sky": "carried",
+  "deepsky": "carried",
+  "sources": "carried",
+  "galaxies": "carried",
+  "comets": "carried",
+  "station": "carried",
+  "meteors": "carried",
+  "satellites": "fresh"
+ },
+ "reasons": {
+  "sky": "not due: checked 19.9 h ago, runs every 166 h",
+  "deepsky": "not due: checked 19.9 h ago, runs every 166 h",
+  "sources": "not due: checked 74.0 h ago, runs every 166 h",
+  "galaxies": "not due: checked 80.0 h ago, runs every 166 h",
+  "comets": "not due: checked 19.9 h ago, runs every 22 h",
+  "station": "not due: checked 19.9 h ago, runs every 22 h",
+  "meteors": "not due: checked 19.9 h ago, runs every 22 h"
+ },
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [
+  "station (195.8 h, carried)"
+ ],
+ "tile_keys": {}
+}
