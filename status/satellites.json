@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "satellites",
+ "title": "Earth satellites' elements: the space stations and the brightest (CelesTrak, from the US Space Force's catalog)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T20:45:44Z",
+ "began": "2027-01-02T20:45:01Z",
+ "updated": "2027-01-02T20:45:44Z",
+ "hour": "2027-01-02T16:41:00Z",
+ "modelRun": null,
+ "source": "CelesTrak",
+ "hours": [
+  "2027-01-02T16:41:00Z"
+ ],
+ "files": {
+  "satellites.json": {
+   "bytes": 22460,
+   "sha256": "3bebfd25693594c0c87653788b6dda32b540c96300a1af8f65bc15bdb132109c"
+  }
+ }
+}

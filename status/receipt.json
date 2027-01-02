@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T20:45:44Z",
+ "mode": "full",
+ "fates": {
+  "sky": "held",
+  "deepsky": "held",
+  "sources": "carried",
+  "galaxies": "carried",
+  "comets": "carried",
+  "station": "carried",
+  "meteors": "carried",
+  "satellites": "fresh",
+  "starlink": "fresh"
+ },
+ "reasons": {
+  "sky": "step sky: upstream failed \u2014 ! a source failed after 4 tries: https://vizier.cfa.harvard.edu/ftp/cats/V/50/catalog.gz: HTTP 301",
+  "deepsky": "step deepsky: upstream failed \u2014 ! a source failed after 4 tries: https://vizier.cfa.harvard.edu/ftp/cats/VII/220A/barnard.dat: HTTP 301",
+  "sources": "not due: checked 74.0 h ago, runs every 166 h",
+  "galaxies": "not due: checked 80.0 h ago, runs every 166 h",
+  "comets": "not due: checked 19.9 h ago, runs every 22 h",
+  "station": "not due: checked 19.9 h ago, runs every 22 h",
+  "meteors": "not due: checked 19.9 h ago, runs every 22 h"
+ },
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}

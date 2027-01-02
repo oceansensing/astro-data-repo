@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "starlink",
+ "title": "Every Starlink's elements (CelesTrak, from the US Space Force's catalog)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T20:45:44Z",
+ "began": "2027-01-02T20:45:01Z",
+ "updated": "2027-01-02T20:45:44Z",
+ "hour": "2027-01-02T18:31:55Z",
+ "modelRun": null,
+ "source": "CelesTrak",
+ "hours": [
+  "2027-01-02T18:31:55Z"
+ ],
+ "files": {
+  "starlink.json": {
+   "bytes": 1353725,
+   "sha256": "f10d5d4da15bd54354756d4109fcebae2cec61f02e0228b04d7e70859402e738"
+  }
+ }
+}
